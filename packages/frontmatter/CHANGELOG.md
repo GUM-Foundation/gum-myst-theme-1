@@ -1,5 +1,15 @@
 # @myst-theme/frontmatter
 
+## 0.18.0
+
+### Minor Changes
+
+- c6699ff: Add hide_authors handling
+
+### Patch Changes
+
+- 10a7355: remove Jupyter Logo that is not clickable
+
 ## 0.17.1
 
 ## 0.17.0

@@ -1,5 +1,13 @@
 # @myst-theme/jupyter
 
+## 0.18.0
+
+### Patch Changes
+
+- ef1b152: Fix execution button positioning
+  - @myst-theme/providers@0.18.0
+  - myst-to-react@0.18.0
+
 ## 0.17.1
 
 ### Patch Changes

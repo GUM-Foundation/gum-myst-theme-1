@@ -1,5 +1,11 @@
 # @myst-theme/common
 
+## 0.18.0
+
+### Patch Changes
+
+- c6699ff: Add hide_authors handling
+
 ## 0.17.1
 
 ## 0.17.0

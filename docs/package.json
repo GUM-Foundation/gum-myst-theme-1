@@ -28,8 +28,8 @@
     "storybook": "^7.0.20"
   },
   "dependencies": {
-    "@myst-theme/frontmatter": "*",
+    "@myst-theme/frontmatter": "workspace:*",
     "myst-frontmatter": "*",
-    "myst-to-react": "*"
+    "myst-to-react": "workspace:*"
   }
 }
